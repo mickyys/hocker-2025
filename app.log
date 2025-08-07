@@ -1,0 +1,5 @@
+
+> app@0.1.0 electron:dev
+> concurrently "npm start" "wait-on http://localhost:3000 && electron ."
+
+sh: 1: concurrently: not found

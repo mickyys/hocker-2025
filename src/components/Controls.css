@@ -1,0 +1,36 @@
+.controls-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    padding: 20px;
+}
+
+.control-button {
+    font-size: 1.5rem;
+    padding: 15px 30px;
+    min-width: 150px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    color: white;
+    font-weight: bold;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.control-button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+.start-button {
+    background-color: #27ae60; /* Green */
+}
+
+.stop-button {
+    background-color: #c0392b; /* Red */
+}
+
+.reset-button {
+    background-color: #7f8c8d; /* Gray */
+}

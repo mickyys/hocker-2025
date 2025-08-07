@@ -1,0 +1,23 @@
+.scoreboard {
+  display: grid;
+  grid-template-areas:
+    "home-team timer away-team"
+    "home-team controls away-team";
+  grid-template-columns: 1fr 2fr 1fr;
+  grid-template-rows: auto 1fr;
+  gap: 20px;
+  padding: 20px;
+  background-color: #1e1e1e;
+  border: 2px solid #444;
+  border-radius: 15px;
+  width: 95vw;
+  max-width: 1400px;
+  margin: 2.5vh auto;
+  height: 90vh;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+
+.home-team-grid { grid-area: home-team; }
+.timer-grid { grid-area: timer; }
+.away-team-grid { grid-area: away-team; }
+.controls-grid { grid-area: controls; }
